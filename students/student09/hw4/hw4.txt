@@ -1,0 +1,12 @@
+# Homework 4 - student09
+# Each ciphertext is a payment order encrypted with a one-time pad. Bytes in hex.
+
+[stage A - XOR checksum]
+ciphertext: ab 79 45 70 28 ea 5c 76 ab a8 81 1e 60 4a 0f d9 28 91 75 6c 98 1f 4e bf 72 96 96 4e cf 94 ea c2 86 a4 3c 31 22 b0 da 2b 30 10 e1 24 f5 9b 9f 99 52 c7 20 35 80 0a
+bob_account: 8872
+eve_account: 6661
+
+[stage B - SUM checksum]
+ciphertext: b9 5b 5d 6b 8d d3 9e 46 89 fa 13 ea f8 a1 94 a4 24 18 82 53 4d ef 06 4a 22 3d e6 9f 17 37 f1 6a d2 ac 50 57 4e 55 43 b8 b3 3a 1e 12 e5 43 cf 63 0e d3 6a 85 d5 e2
+bob_account: 8813
+eve_account: 8615

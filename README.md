@@ -9,6 +9,7 @@
 | 1 | צופן קיסר וטרנספוזיציה | [assignments/hw1](assignments/hw1/README.md) | `students/studentXX/hw1/hw1.txt` |
 | 2 | צופן החלפה וניתוח תדירויות | [assignments/hw2](assignments/hw2/README.md) | `students/studentXX/hw2/hw2.txt` |
 | 3 | צופן ויז'נר, קסיסקי ו-Crib Dragging | [assignments/hw3](assignments/hw3/README.md) | `students/studentXX/hw3/hw3.txt` |
+| 4 | XOR, פנקס חד-פעמי וגמישות | [assignments/hw4](assignments/hw4/README.md) | `students/studentXX/hw4/hw4.txt` |
 | חנוכה | אתגר: הסביבונים השזורים | [assignments/hw-hanukkah](assignments/hw-hanukkah/README.md) | `students/studentXX/hanukkah/letter.txt` |
 
 ## איך מגישים

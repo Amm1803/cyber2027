@@ -1,0 +1,27 @@
+name: Submission check
+
+# Runs on every Pull Request. Checks only that the files are in the right place.
+# The code itself is checked by the HW tests. How to fix problems: docs/SUBMIT.md
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  files:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Are the files in the right place?
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: python tests/check_submission.py "origin/$BASE_REF"

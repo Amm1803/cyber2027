@@ -1,0 +1,46 @@
+{
+ "student01": {
+  "message": "a7fc9cebf818f305272a3a751813ca696c3055a41e113e8c271a8d28e607f7c3",
+  "types": "0fa0b3ab13e5683c963f7f7060963387df5f890187980677089134ed1afb0b2f"
+ },
+ "student02": {
+  "message": "d20dfa7a3b8371692ae37e96436be588676cc476fa34bd8afb62fc28e8a29c30",
+  "types": "8656540dc0dae6b8ad453d8ff375a13892250f0e3c4ac63f626830be7cb5df8a"
+ },
+ "student03": {
+  "message": "607a8638798395b6b082a89dd8e4d5c7edaed5cd4cf694a2d5a25863cc27ffdb",
+  "types": "d19ba0ee435ebcc3c26ffd03f829493227f4cd2af2f1abbbace2694dd1407ab3"
+ },
+ "student04": {
+  "message": "f685b9be46985872f343b2a5358a269575741d3285aa98a521ed8be8aa64dc24",
+  "types": "382bba324be75846a37989bec0ad517083984e7ab70ce57402c5ea0b46982a6e"
+ },
+ "student05": {
+  "message": "6df9d465c2ee4206b4822d5ef1987183bb5e759aa9fae6ea5cc3b698a9f300bd",
+  "types": "37481c3776f95e8b1ea983be572e16d786e3188529c49ee71505ae7114c99b79"
+ },
+ "student06": {
+  "message": "216eb977c5e77392d31c6bf6559cf7fb3ef3351ecc211ec99f5e753fe2666caf",
+  "types": "a86b9d83b6e896edfb8a6d5dc59d03f1cf29300217df93bdb82b482287c453fb"
+ },
+ "student07": {
+  "message": "895e470e11d5efab211379e078d69be4cc6a65c0cfd61abbab23513a78ad37df",
+  "types": "85a96b7b9be775edbc7dcecdd6ba0130d7ab30f96cdf192e80f98513beee4e45"
+ },
+ "student08": {
+  "message": "7877ae3d44ebd72b87e47577287569ba4063950673892e2b1b25a7143e8eda97",
+  "types": "d2212feea2a0de2bb18b2acd58d1ce47e925ef1c4a61ec0537ef8d90c86ee3e7"
+ },
+ "student09": {
+  "message": "84a223e4abfb8d49836e7553776f58bf5754e0a922eb274a02d97488d105a063",
+  "types": "abf0e8c4cf14cd910a2a145fc4d3a9195d31ff9706caa3f17d80e7a51fab7570"
+ },
+ "student10": {
+  "message": "109ce388d886ad177f1514661b426407b4b3cc1f48a5cc21ef61ed8852da1f97",
+  "types": "917f9cce0d0efdacb87831961c8ad57af27e24e3a597e58560f4c6aab8677b5e"
+ },
+ "student11": {
+  "message": "5fa85858e3a5721ce17f3c934333aae757a8f255795d5fd0b4c3c1c129160c7a",
+  "types": "47c596a5c93a7f5290039ccd2a702b124138a9450cf400e84cc67dbdea69e64f"
+ }
+}

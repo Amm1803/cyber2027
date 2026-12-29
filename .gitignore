@@ -1,5 +1,10 @@
 __pycache__/
 .pytest_cache/
 .venv/
+venv/
+env/
+.idea/
+.vscode/
+*.pyc
 .ipynb_checkpoints/
 .DS_Store

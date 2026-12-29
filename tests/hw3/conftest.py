@@ -1,7 +1,6 @@
 """Shared setup for the homework 3 tests: finds the student folder and loads solution.py."""
 import importlib.util
 import json
-import os
 import re
 from pathlib import Path
 
@@ -9,11 +8,6 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-
-
-def pytest_addoption(parser):
-    parser.addoption("--student", default=os.environ.get("STUDENT", ""),
-                     help="student code, for example: --student student05")
 
 
 @pytest.fixture(scope="session")

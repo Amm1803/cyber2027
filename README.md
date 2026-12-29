@@ -10,13 +10,14 @@
 | 2 | צופן החלפה וניתוח תדירויות | [assignments/hw2](assignments/hw2/README.md) | `students/studentXX/hw2/hw2.txt` |
 | 3 | צופן ויז'נר, קסיסקי ו-Crib Dragging | [assignments/hw3](assignments/hw3/README.md) | `students/studentXX/hw3/hw3.txt` |
 | 4 | XOR, פנקס חד-פעמי וגמישות | [assignments/hw4](assignments/hw4/README.md) | `students/studentXX/hw4/hw4.txt` |
+| 5 | התיק של איב: כל הצפנים, ופיתוח PRG | [assignments/hw5](assignments/hw5/README.md) | `students/studentXX/hw5/hw5.txt` |
 | חנוכה | אתגר: הסביבונים השזורים | [assignments/hw-hanukkah](assignments/hw-hanukkah/README.md) | `students/studentXX/hanukkah/letter.txt` |
 
 ## איך מגישים
 
-1. עושים clone למאגר ופותחים branch חדש, למשל `student05-hw2`.
-2. שמים את הקוד, הגרף והתשובות **רק** בתיקייה של התרגול בתיקייה האישית שלכם, למשל `students/student05/hw2/`.
-3. עושים push ופותחים Pull Request אל `main`.
+לכל תרגיל פותחים branch חדש ו-Pull Request חדש, ושמים את הקבצים **רק** בתיקייה של התרגיל, למשל `students/student05/hw4/`.
+
+ההסבר המלא, צעד אחר צעד, כולל תיקון טעויות נפוצות: **[docs/SUBMIT.md](docs/SUBMIT.md)**.
 
 ## בדיקות אוטומטיות
 

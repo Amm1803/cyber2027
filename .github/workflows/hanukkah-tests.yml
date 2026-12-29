@@ -41,20 +41,7 @@ jobs:
           if [ "$EVENT" = "workflow_dispatch" ]; then
             student="$INPUT_STUDENT"
           else
-            changed=$(git diff --name-only "origin/$BASE_REF...HEAD")
-            echo "Files changed in this Pull Request:"
-            echo "$changed"
-            outside=$(echo "$changed" | grep -vE '^students/student[0-9]{2}/' || true)
-            if [ -n "$outside" ]; then
-              echo "::error::A homework Pull Request may only change files inside your own students/studentXX/ folder."
-              exit 1
-            fi
-            folders=$(echo "$changed" | cut -d/ -f2 | sort -u)
-            if [ "$(echo "$folders" | wc -l)" -ne 1 ]; then
-              echo "::error::This Pull Request changes more than one student folder."
-              exit 1
-            fi
-            student="$folders"
+            student=$(python tests/check_submission.py "origin/$BASE_REF" --find hanukkah)
           fi
           if ! echo "$student" | grep -qE '^student[0-9]{2}$'; then
             echo "::error::Invalid student code."

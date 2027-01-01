@@ -2,12 +2,12 @@
 
 For each key length, encrypt the (decrypted) letter text with 20 random keys
 of that length, then check how often guess_key_length finds the right length
-and how often break_vigenere recovers the exact key when given the length.
+and how often recover_key recovers the exact key when given the length.
 """
 import random
 import string
 
-from solution import encrypt, decrypt, guess_key_length, break_vigenere
+from solution import encrypt, decrypt, guess_key_length, recover_key
 
 random.seed(9)
 
@@ -22,9 +22,9 @@ for length in [4, 6, 8, 10, 12, 16, 20, 30, 40]:
     for _ in range(trials):
         key = "".join(random.choice(string.ascii_lowercase) for _ in range(length))
         encrypted = encrypt(plaintext, key)
-        if guess_key_length(encrypted, max_len=50) == length:
+        if guess_key_length(encrypted, max_length=50) == length:
             guessed += 1
-        if break_vigenere(encrypted, length) == key:
+        if recover_key(encrypted, length) == key:
             broken += 1
     print(length, "guess_key_length:", guessed, "/", trials,
-          " break_vigenere:", broken, "/", trials)
+          " recover_key:", broken, "/", trials)
